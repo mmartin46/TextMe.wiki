@@ -23,7 +23,7 @@ android devices.
 [![Screenshot-2024-01-24-134358.png](https://i.postimg.cc/xCV6dmK3/Screenshot-2024-01-24-134358.png)](https://postimg.cc/jWvHgL3D)
 
 ## 5. Architecture
-### Programming Language
+### Programming Languages
 - Java
 ### Front End Services
 - Android Views, XML

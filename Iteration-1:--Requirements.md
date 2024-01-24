@@ -24,7 +24,7 @@ android devices.
 
 ## 5. Architecture
 ### Programming Language
-Java
+- Java
 ### Front End Services
 - Android Views, XML
 ### Back End Services

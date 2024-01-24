@@ -16,8 +16,16 @@ android devices.
 * Edit Profile
 * Add Users
 
-## UML Use Case Diagram
+## 4. UML Use Case Diagram
 [![Untitled-Diagram-drawio.png](https://i.postimg.cc/R0M6dVQL/Untitled-Diagram-drawio.png)](https://postimg.cc/v4NZHyK4)
 
-## Screenshots
+## 5. Screenshots
 [![Screenshot-2024-01-24-134358.png](https://i.postimg.cc/xCV6dmK3/Screenshot-2024-01-24-134358.png)](https://postimg.cc/jWvHgL3D)
+
+## 5. Architecture
+
+### Front End
+Android, XML
+
+### Back End Services
+- Firebase Realtime Database, Firebase Cloud Messaging, Firebase Database

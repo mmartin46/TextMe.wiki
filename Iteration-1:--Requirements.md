@@ -19,3 +19,5 @@ android devices.
 ## UML Use Case Diagram
 [![Untitled-Diagram-drawio.png](https://i.postimg.cc/R0M6dVQL/Untitled-Diagram-drawio.png)](https://postimg.cc/v4NZHyK4)
 
+## Screenshots
+[![Screenshot-2024-01-24-134358.png](https://i.postimg.cc/xCV6dmK3/Screenshot-2024-01-24-134358.png)](https://postimg.cc/jWvHgL3D)

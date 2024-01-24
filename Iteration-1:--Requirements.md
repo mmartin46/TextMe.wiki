@@ -17,6 +17,6 @@ android devices.
 * Add Users
 
 ## UML Use Case Diagram
-[Untitled-Diagram-drawio.png](https://postimg.cc/v4NZHyK4)
+<a href='https://postimg.cc/v4NZHyK4' target='_blank'><img src='https://i.postimg.cc/v4NZHyK4/Untitled-Diagram-drawio.png' border='0' alt='Untitled-Diagram-drawio'/></a>
 
 

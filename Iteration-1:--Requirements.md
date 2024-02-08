@@ -37,5 +37,11 @@ android devices.
 > > There needs to also be security measures to make sure
 > > their credentials meet the application standards.
 > * The user wants to login to their account.
+> > The user must have a setup account in order
+> > to access their account and move to the main
+> > page. If the user doesn't have a proper login
+> > credentials, access should be denied.
+> > However, there are other options such
+> > as creating an account.
 > * The user wants to message other users.
 > * The user wants to add other users.

@@ -31,7 +31,7 @@ android devices.
 - Firebase Realtime Database, Firebase Cloud Messaging, Firebase Database
 
 ## 7. Use Cases
-* The user wants to create an account.
-* The user wants to login to their account.
-* The user wants to message other users.
-* The user wants to add other users.
+> * The user wants to create an account.
+> * The user wants to login to their account.
+> * The user wants to message other users.
+> * The user wants to add other users.

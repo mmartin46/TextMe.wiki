@@ -22,10 +22,16 @@ android devices.
 ## 5. Screenshots
 [![Screenshot-2024-01-24-134358.png](https://i.postimg.cc/xCV6dmK3/Screenshot-2024-01-24-134358.png)](https://postimg.cc/jWvHgL3D)
 
-## 5. Architecture
+## 6. Architecture
 ### Programming Languages
 - Java
 ### Front End Services
 - Android Views, XML
 ### Back End Services
 - Firebase Realtime Database, Firebase Cloud Messaging, Firebase Database
+
+### 7. Use Cases
+* The user wants to create an account.
+* The user wants to login to their account.
+* The user wants to message other users.
+* The user wants to add other users.

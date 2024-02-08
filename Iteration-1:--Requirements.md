@@ -11,7 +11,6 @@ android devices.
 
 ### 3. Components
 * Login
-* Forgot Password
 * Create Account
 * Edit Profile
 * Add Users

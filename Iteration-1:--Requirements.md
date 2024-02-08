@@ -32,6 +32,10 @@ android devices.
 
 ## 7. Use Cases
 > * The user wants to create an account.
+> > When the user wants to create an account, they will
+> > need to setup their email, username, and password.
+> > There needs to also be security measures to make sure
+> > their credentials meet the application standards.
 > * The user wants to login to their account.
 > * The user wants to message other users.
 > * The user wants to add other users.

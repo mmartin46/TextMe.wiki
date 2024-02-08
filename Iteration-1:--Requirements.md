@@ -30,7 +30,7 @@ android devices.
 ### Back End Services
 - Firebase Realtime Database, Firebase Cloud Messaging, Firebase Database
 
-### 7. Use Cases
+## 7. Use Cases
 * The user wants to create an account.
 * The user wants to login to their account.
 * The user wants to message other users.

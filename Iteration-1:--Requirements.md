@@ -44,4 +44,9 @@ android devices.
 > > However, there are other options such
 > > as creating an account.
 > * The user wants to message other users.
+> > The user must go on the add other users screen,
+> > select the user they would like to message,
+> > and message them if they desire.
 > * The user wants to add other users.
+> > The user will click on a button in the main
+> > page that will allow them to add other users.

@@ -41,6 +41,12 @@ In continuation, sensitive information that is given by the user is encrypted to
 for their use within the application. Moreover, the user's data is common requested if a user wants to make
 a change or has forgot sensitive information on their account.
 
+#### Persistent Layer
+The persistent layer is responsible for how the data is stored for the application.
+Moreover, the backend service utilized for the TextMe application is Firestore. The service
+allows real-time updates for changes within the application as well as an organization
+of how the data should be stored.
+
 ### Architectural Design
 Layered Architecture Design
 

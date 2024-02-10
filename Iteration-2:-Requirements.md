@@ -43,4 +43,5 @@ a change or has forgot sensitive information on their account.
 
 ### Architectural Design
 Layered Architecture Design
+
 ![](https://i.postimg.cc/WzRFnyqr/Architecture-drawio.png)

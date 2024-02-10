@@ -11,12 +11,12 @@ android devices.
 * **Messaging**: Users can message other users.
 
 ## 3. Components
-* Login
-* Forgot Password
-* Create Account
-* Edit Profile
-* Add Users
-* Search Users
+* **Login**: Allows users to use their accounts.
+* **Forgot Password**: If the user has forgotten their password, they can get a confirmation code to access their account.
+* **Create Account**: Allows users to create an account.
+* **Edit Profile**: Allows users to modify profile information.
+* **Add Users**: Allows users to add other users.
+* **Search Users**: Allows a filter for searching for specific users.
 
 ## 4. UML Class Diagram
 ![](https://i.postimg.cc/FR4qHZBh/Main-UI-drawio.png)

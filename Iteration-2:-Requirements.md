@@ -16,3 +16,6 @@ android devices.
 * Edit Profile
 * Add Users
 * Search Users
+
+### 4. UML Class Diagram
+[Main-UI-drawio.png](https://postimg.cc/2q0TH4Yt)

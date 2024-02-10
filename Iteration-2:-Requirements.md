@@ -7,9 +7,9 @@ android devices.
 * Users can add other available users
 * Users can check on recent conversations
 * Users may also edit their information within the application.
-* Users can message other people
+* Users can message other users.
 
-### 3. Components
+## 3. Components
 * Login
 * Forgot Password
 * Create Account
@@ -17,8 +17,21 @@ android devices.
 * Add Users
 * Search Users
 
-### 4. UML Class Diagram
+## 4. UML Class Diagram
 ![](https://i.postimg.cc/FR4qHZBh/Main-UI-drawio.png)
 
-### 5. Architectural Design
+## 5. Architecture
+
+### Summary
+The presentation layer is responsible for handling the user interface functionality for the application.
+Android Studio allows XML in order to allow a graphical UI for end-users to interact with.
+
+The services layer hides the application's business logic, which provides a set of reusable functions and 
+operations that can be access by different parts of the application. Moreover, the user will initially
+use the main screen and decide whether to utilize the login, create account, or forgot password service.
+When the user logins in to/creates their account, they will be able to access other features in the application.
+As an example, the user can edit the profile picture, add, or search for other users.
+
+### Architectural Design
+Layered Architecture Design
 ![](https://i.postimg.cc/WzRFnyqr/Architecture-drawio.png)

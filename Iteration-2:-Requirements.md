@@ -19,3 +19,6 @@ android devices.
 
 ### 4. UML Class Diagram
 ![](https://i.postimg.cc/FR4qHZBh/Main-UI-drawio.png)
+
+### 5. Architectural Design
+![](https://i.postimg.cc/WzRFnyqr/Architecture-drawio.png)

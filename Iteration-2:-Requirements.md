@@ -59,8 +59,8 @@ Layered Architecture Design
 
 ![](https://i.postimg.cc/WzRFnyqr/Architecture-drawio.png)
 
-## 6. Use-Cases
-### Use-Case Scenarios
+## 6. Use Cases
+### Use Case Scenarios
 | Use Case | Description |
 |   :--:   |   :--:   |
 |The user wants to create an account.|When the user wants to create an account, they will need to setup their email, username, and password. There needs to also be security measures to make sure their credentials meet the application standards.|
@@ -68,5 +68,5 @@ Layered Architecture Design
 |The user wants to message other users.|The user must go on the add other users screen, select the user they would like to message, and message them if they desire.|
 |The user wants to add other users.|The user will click on a button in the main page that will allow them to add other users.|
 
-##3 UML Use Case Diagram
+### UML Use Case Diagram
 [![Untitled-Diagram-drawio.png](https://i.postimg.cc/R0M6dVQL/Untitled-Diagram-drawio.png)](https://postimg.cc/v4NZHyK4)

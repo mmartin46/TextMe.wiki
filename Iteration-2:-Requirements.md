@@ -23,14 +23,23 @@ android devices.
 ## 5. Architecture
 
 ### Summary
+
+#### Presentation Layer
 The presentation layer is responsible for handling the user interface functionality for the application.
 Android Studio allows XML in order to allow a graphical UI for end-users to interact with.
 
+#### Services Layer
 The services layer hides the application's business logic, which provides a set of reusable functions and 
 operations that can be access by different parts of the application. Moreover, the user will initially
 use the main screen and decide whether to utilize the login, create account, or forgot password service.
 When the user logins in to/creates their account, they will be able to access other features in the application.
 As an example, the user can edit the profile picture, add, or search for other users.
+
+#### Business Logic Layer
+The business logic layer hides the logic and rules that define the functionality of the application.
+In continuation, sensitive information that is given by the user is encrypted to ensure proper security
+for their use within the application. Moreover, the user's data is common requested if a user wants to make
+a change or has forgot sensitive information on their account.
 
 ### Architectural Design
 Layered Architecture Design

@@ -21,6 +21,11 @@ android devices.
 ## 4. UML Class Diagram
 ![](https://i.postimg.cc/FR4qHZBh/Main-UI-drawio.png)
 
+## 4.5. Use-Cases
+
+| Use Case | Description |
+|   :--:   |   :--:   |
+
 ## 5. Architecture
 
 ### Summary

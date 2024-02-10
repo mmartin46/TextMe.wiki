@@ -47,6 +47,12 @@ Moreover, the backend service utilized for the TextMe application is Firestore. 
 allows real-time updates for changes within the application as well as an organization
 of how the data should be stored.
 
+#### Database Layer
+The database layer is responsible for managing the data in a structured behavior.
+As an example, I utilized the Firestore Database, Cloud Messaging, and Authentication
+for messaging in the application as well as JavaMail to notify users of any
+requested information.
+
 ### Architectural Design
 Layered Architecture Design
 
